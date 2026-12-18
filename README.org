@@ -4,7 +4,7 @@ A dialogue system language implementation
 
 |---------+---------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/speechless.git |
-| commit  | eaf8121                                           |
+| commit  | 1a68019                                           |
 | systems | speechless                                        |
 |---------+---------------------------------------------------|
  
